@@ -437,6 +437,18 @@
     font-weight: 700;
   }
 
+  .profile-layout {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .profile-copy p {
+    font-size: 1.08rem;
+    color: var(--gray);
+    line-height: 1.9;
+    margin-bottom: 1.4em;
+  }
+  .profile-copy p:last-child { margin-bottom: 0; }
+
   /* ── SERVICES ── */
   #services { background: var(--light-gray); }
   .services-stack { display: flex; flex-direction: column; gap: 32px; }
@@ -892,6 +904,7 @@
     .contact-wrap { padding: 40px 26px; }
     .overview-card { padding: 42px 36px; }
     .overview-card p { font-size: 1.1rem; }
+    .profile-copy p { font-size: 1.05rem; }
     .strength-item { padding: 28px 26px; }
     .strength-body h3 { font-size: 1.1rem; }
     .strength-body p { font-size: 1rem; }
